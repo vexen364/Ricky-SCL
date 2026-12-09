@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14"><title>RSCL — RickGDPS Spam Challenge List</title>
+<style>
+:root{--bg:#080b14;--p:#101827;--p2:#162238;--line:#293953;--txt:#eef5ff;--muted:#91a1ba;--c:#43e8ff;--m:#ff4fd8;--g:#65f2b0;--y:#ffd36a;--r:#ff7188}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% -10%,#183052 0,transparent 42%),radial-gradient(ellipse at 90% 4%,#35143b 0,transparent 34%),var(--bg);color:var(--txt);font:15px/1.5 system-ui,sans-serif}.wrap{width:min(1120px,calc(100% - 28px));margin:auto}
+header{border-bottom:1px solid #ffffff18;padding:16px 0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--c),#6876ff,var(--m));display:grid;place-items:center;color:#07101b;font-weight:1000;font-size:20px}.brand b{letter-spacing:1.6px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}
+.btn{border:1px solid var(--line);background:#17243a;color:var(--txt);padding:10px 14px;border-radius:10px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{border-color:var(--c)}.primary{background:linear-gradient(100deg,#19bcd5,#6977ff);border:0;color:#06101a}.discord{background:#5865f2;border:0;color:white}.danger{border-color:#ff718855;color:#ff9aaa;background:#ff718812}.success{border-color:#65f2b055;color:var(--g)}
+.hero{padding:38px 0 18px}.kicker{color:var(--c);font-size:11px;letter-spacing:3px;font-weight:800}h1{font-size:clamp(35px,7vw,58px);line-height:1.02;letter-spacing:-2px;margin:10px 0}h1 span{background:linear-gradient(90deg,var(--c),#a2aaff,var(--m));color:transparent;background-clip:text}.desc{color:var(--muted);max-width:720px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}.stat{border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:#111b2cdd}.stat strong{display:block;font-size:24px}.stat small{color:var(--muted);font-size:10px;letter-spacing:1.3px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.panel{border:1px solid var(--line);border-radius:15px;background:#0d1421dd;padding:16px;margin:16px 0}.panel h2{font-size:14px;letter-spacing:1.4px;margin:0 0 12px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:10px;letter-spacing:1px;color:var(--muted)}input,select,textarea{width:100%;background:#0a1120;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:inherit;min-width:0}textarea{resize:vertical}.wide{grid-column:1/-1}.hint{font-size:11px;color:var(--muted);margin:8px 0 0}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 12px}.tools input{flex:1;min-width:180px}.tools select{max-width:190px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px}.tab{border:1px solid var(--line);background:#111b2c;color:var(--muted);padding:9px 13px;border-radius:10px;cursor:pointer;font-weight:800}.tab.active{color:#06101a;background:var(--c);border-color:var(--c)}
+.section{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px}.section b{letter-spacing:1.4px;font-size:13px}.muted{color:var(--muted);font-size:12px}
+.tablebox{border:1px solid var(--line);border-radius:15px;overflow:auto;background:#0d1421dd}table{width:100%;border-collapse:collapse;min-width:900px}th{text-align:left;background:#141f32;color:var(--muted);font-size:10px;letter-spacing:1.2px;padding:12px}td{padding:13px 12px;border-top:1px solid #ffffff0c}tbody tr:hover{background:#17243a88}.rank{color:var(--c);font-weight:900;font-size:17px}.name{font-weight:800}.sub{color:var(--muted);font-size:11px}.pill{display:inline-block;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:800;border:1px solid #65f2b055;color:var(--g);background:#65f2b012}.empty{text-align:center;padding:35px;color:var(--muted)}.proof{display:block;width:150px;max-width:100%;border-radius:9px;overflow:hidden;text-decoration:none;color:var(--txt);background:#101827;border:1px solid var(--line)}.proof img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.proof span{display:block;padding:6px 8px;font-size:10px;color:var(--c);font-weight:800}.banned{opacity:.55}.banned-label{color:var(--r);font-weight:900;font-size:10px}.admin-actions{display:flex;gap:5px;flex-wrap:wrap}.admin-actions .btn{padding:6px 8px;font-size:10px}
+.notice{margin:15px 0 30px;padding:12px 14px;border:1px solid #43e8ff30;background:#43e8ff09;border-radius:11px;color:#b9cbe0;font-size:12px}footer{border-top:1px solid #ffffff15;padding:20px 0 28px;color:var(--muted);font-size:11px}
+#status{margin:10px 0;padding:9px 12px;border-radius:9px;font-size:12px;background:#17243a;color:var(--muted)}#status.error{color:#ff9aaa;border:1px solid #ff718855}#status.ok{color:var(--g);border:1px solid #65f2b055}
+.hidden{display:none!important}.login-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.right{margin-left:auto}
+@media(max-width:600px){.brand b{font-size:13px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:20px}.formgrid,.login-grid{grid-template-columns:1fr}.wide{grid-column:auto}.hero{padding-top:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><div class="logo">R</div><div><b>RICKGDPS SPAM LIST</b><small>COMMUNITY CHALLENGE RANKING</small></div></div><div class="actions" style="margin:0"><a class="btn discord" href="https://discord.gg/3sskWjs88" target="_blank" rel="noopener">Join Discord ↗</a><button class="btn" id="loginOpen">Owner Login</button></div></div></header>
+<main class="wrap">
+<section class="hero"><div class="kicker">RICKGDPS // SPAM CHALLENGES</div><h1>THE <span>SPAM</span><br>LEADERBOARD.</h1><p class="desc">A community ranking hub for spam-focused Geometry Dash levels on RickGDPS. Explore rankings, compare CPS and FPS, and discover challenges.</p>
+<div class="stats"><div class="stat"><strong id="total">0</strong><small>LISTED LEVELS</small></div><div class="stat"><strong id="topCps">—</strong><small>HIGHEST CPS</small></div><div class="stat"><strong id="topFps">—</strong><small>HIGHEST FPS</small></div></div></section>
+<div id="status">Connecting to the shared RSCL database…</div>
+<section class="panel hidden" id="loginPanel"><div class="section"><b>OWNER / CO-OWNER LOGIN</b><button class="btn" id="loginClose">Close</button></div><form id="loginForm"><div class="login-grid"><div class="field"><label>EMAIL</label><input id="email" type="email" autocomplete="username" required placeholder="Admin email"></div><div class="field"><label>PASSWORD</label><input id="password" type="password" autocomplete="current-password" required placeholder="Password"></div></div><div class="actions"><button class="btn primary" type="submit" id="loginBtn">Login</button></div><p class="hint">Only emails registered in the RSCL admin allowlist can manage the leaderboard.</p></form></section>
+<section class="panel hidden" id="adminPanel"><div class="section"><b>◈ ADMIN CONTROL PANEL</b><span class="pill">ADMIN ACCESS ACTIVE</span></div><p class="muted" id="adminEmail"></p>
+<h2 id="formHeading">＋ ADD LEVEL TO LIST</h2><form id="levelForm"><input type="hidden" id="editId"><div class="formgrid">
+<div class="field"><label for="name">LEVEL NAME *</label><input id="name" required maxlength="70" placeholder="Level name"></div>
+<div class="field"><label for="creator">CREATOR *</label><input id="creator" required maxlength="50" placeholder="Creator name"></div>
+<div class="field"><label for="levelid">RICKGDPS LEVEL ID</label><input id="levelid" maxlength="30" placeholder="Level ID (optional)"></div>
+<div class="field"><label for="rank">MAIN LIST RANK *</label><input id="rank" type="number" min="1" max="99999" step="1" required value="999"></div>
+<div class="field"><label for="cps">LONG / PEAK CPS *</label><input id="cps" type="number" min="0" max="100000" step="0.1" required placeholder="e.g. 18"></div>
+<div class="field"><label for="fps">FPS REQUIREMENT / TARGET *</label><input id="fps" type="number" min="1" max="1000000" step="1" required placeholder="e.g. 240"></div>
+<div class="field"><label for="duration">LONG CPS DURATION</label><input id="duration" maxlength="40" placeholder="e.g. 00:45 or 10 minutes"></div>
+<div class="field"><label for="category">CATEGORY</label><select id="category"><option>Spam Challenge</option><option>Long CPS</option><option>High FPS</option><option>Long CPS + High FPS</option></select></div>
+<div class="field wide"><label for="video">VIDEO VERIFICATION LINK (YOUTUBE)</label><input id="video" type="url" placeholder="https://..."></div>
+<div class="field wide"><label for="notes">NOTES</label><textarea id="notes" rows="2" maxlength="240" placeholder="Extra details (optional)"></textarea></div>
+</div><div class="actions"><button class="btn primary" type="submit" id="saveBtn">Add Level</button><button class="btn" type="button" id="cancelEdit">Clear / Cancel Edit</button><button class="btn danger right" type="button" id="logoutBtn">Logout</button></div></form></section>
+<div class="actions"><button class="btn" id="roulette">🎲 Level Roulette</button><span class="muted" id="rouletteResult" aria-live="polite"></span></div>
+<div class="tabs"><button class="tab active" data-tab="main">MAIN LIST</button><button class="tab" data-tab="cps">TOP CPS</button><button class="tab" data-tab="fps">TOP FPS</button><button class="tab" data-tab="long">LONG CPS</button><button class="tab" data-tab="all">ALL LEVELS</button></div>
+<div class="tools"><input id="search" type="search" placeholder="Search level or creator..."><select id="categoryFilter"><option value="all">All categories</option><option>Spam Challenge</option><option>Long CPS</option><option>High FPS</option><option>Long CPS + High FPS</option></select><select id="statusFilter"><option value="all">All statuses</option><option value="active">Active only</option><option value="banned">Banned only</option></select></div>
+<div class="section"><b id="listTitle">◈ MAIN LIST RANKING</b><span class="muted" id="count">0 results</span></div>
+<div class="tablebox"><table><thead><tr><th>RANK</th><th>LEVEL / CREATOR</th><th>LONG / PEAK CPS</th><th>FPS</th><th>DURATION</th><th>CATEGORY</th><th>VIDEO PROOF</th><th>STATUS / ADMIN</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty">Loading levels…</div></div>
+<div class="notice"><b>RSCL rules:</b> The leaderboard is public. Only approved owner/co-owner accounts can add, edit, rank, ban, unban, or delete levels. Rankings in Main List follow the rank number set by admins.</div>
+</main><footer><div class="wrap">RSCL · RICKGDPS SPAM CHALLENGE LIST <span style="float:right">DARK NEON COMMUNITY EDITION</span></div></footer>
+<script>
+const SUPABASE_URL = "https://kqumcdioeikivkcxnaze.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_KrBoUw83UPRZHvMLRTytfw_y7BKTgyN";
+const $ = id => document.getElementById(id);
+let levels=[], currentTab='main', accessToken=localStorage.getItem('rscl_access_token')||'', admin=false, adminUser=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function status(m,k=''){ $('status').textContent=m;$('status').className=k; }
+async function api(path,options={}){
+ const token=accessToken||SUPABASE_ANON_KEY;
+ const res=await fetch(`${SUPABASE_URL}/rest/v1/${path}`,{...options,headers:{apikey:SUPABASE_ANON_KEY,Authorization:`Bearer ${token}`,'Content-Type':'application/json',...(options.headers||{})}});
+ const body=await res.text();if(!res.ok)throw new Error(body||`Supabase error ${res.status}`);return body?JSON.parse(body):null;
+}
+async function authRequest(path,body){
+ const res=await fetch(`${SUPABASE_URL}/auth/v1/${path}`,{method:'POST',headers:{apikey:SUPABASE_ANON_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const data=await res.json();if(!res.ok)throw new Error(data.msg||data.message||data.error_description||'Authentication failed');return data;
+}
+async function verifyAdmin(){
+ admin=false;adminUser=null;
+ if(!accessToken){updateAdminUI();return false;}
+ try{
+  const u=await authRequest('user',{}).catch(async()=>{
+   const r=await fetch(`${SUPABASE_URL}/auth/v1/user`,{headers:{apikey:SUPABASE_ANON_KEY,Authorization:`Bearer ${accessToken}`}});
+   const d=await r.json();if(!r.ok)throw new Error('Session expired');return d;
+  });
+  adminUser=u;
+  const result=await api('rpc/is_rscl_admin',{method:'POST',body:'{}'});
+  admin=result===true;
+  if(!admin){accessToken='';localStorage.removeItem('rscl_access_token');adminUser=null;}
+ }catch(e){accessToken='';localStorage.removeItem('rscl_access_token');admin=false;adminUser=null;}
+ updateAdminUI();return admin;
+}
+function updateAdminUI(){
+ $('adminPanel').classList.toggle('hidden',!admin);
+ $('loginOpen').textContent=admin?'Admin Active':'Owner Login';
+ $('adminEmail').textContent=adminUser?.email||'';
+}
+function videoThumb(url){
+ if(!url)return '';try{const u=new URL(url);let id='';
+ if(u.hostname.includes('youtu.be'))id=u.pathname.slice(1);
+ else if(u.hostname.includes('youtube.com')){id=u.searchParams.get('v')||'';if(!id){const m=u.pathname.match(/\/(?:shorts|embed|live)\/([^/?]+)/);if(m)id=m[1];}}
+ return id?`https://img.youtube.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`:'';}catch{return '';}
+}
+async function load(){
+ try{levels=await api('levels?select=*&order=list_rank.asc,created_at.desc');status('Connected — shared RSCL database is active.','ok');render();}
+ catch(e){status('Database error: '+e.message,'error');$('empty').textContent='Could not load levels. Check Supabase setup.';render();}
+}
+function render(){
+ const q=$('search').value.toLowerCase().trim(),cat=$('categoryFilter').value,sf=$('statusFilter').value;
+ let a=levels.filter(x=>(cat==='all'||x.category===cat)&&(sf==='all'||(sf==='banned'?x.banned:!x.banned))&&[x.name,x.creator,x.levelid,x.notes].join(' ').toLowerCase().includes(q));
+ if(currentTab==='main')a.sort((x,y)=>Number(x.list_rank||999999)-Number(y.list_rank||999999)||Number(y.cps)-Number(x.cps));
+ if(currentTab==='cps')a.sort((x,y)=>Number(y.cps)-Number(x.cps));
+ if(currentTab==='fps')a.sort((x,y)=>Number(y.fps)-Number(x.fps));
+ if(currentTab==='long')a.sort((x,y)=>Number(y.duration_seconds)-Number(x.duration_seconds)||Number(y.cps)-Number(x.cps));
+ if(currentTab==='all')a.sort((x,y)=>new Date(y.created_at)-new Date(x.created_at));
+ $('total').textContent=levels.length;$('topCps').textContent=levels.length?Math.max(...levels.map(x=>Number(x.cps)))+'':'—';$('topFps').textContent=levels.length?Math.max(...levels.map(x=>Number(x.fps))).toLocaleString()+'':'—';
+ $('count').textContent=a.length+' results';$('listTitle').textContent={main:'◈ MAIN LIST RANKING',cps:'◈ TOP CPS RANKING',fps:'◈ TOP FPS RANKING',long:'◈ LONG CPS RANKING',all:'◈ ALL LEVELS'}[currentTab];
+ $('empty').style.display=a.length?'none':'block';
+ $('rows').innerHTML=a.map((x,i)=>{
+  const thumb=videoThumb(x.video),proof=x.video?`<a class="proof" href="${esc(x.video)}" target="_blank" rel="noopener">${thumb?`<img src="${esc(thumb)}" alt="Video verification thumbnail" loading="lazy">`:'<div style="aspect-ratio:16/9;display:grid;place-items:center;color:var(--c);font-size:25px">▶</div>'}<span>▶ WATCH VERIFICATION</span></a>`:'—';
+  const rank=currentTab==='main'?Number(x.list_rank||i+1):i+1;
+  let controls=x.banned?'<span class="banned-label">BANNED</span>':'<span class="pill">ACTIVE</span>';
+  if(admin)controls+=`<div class="admin-actions"><button class="btn" data-edit="${esc(x.id)}">Edit</button><button class="btn ${x.banned?'success':'danger'}" data-ban="${esc(x.id)}">${x.banned?'Unban':'Ban'}</button><button class="btn danger" data-delete="${esc(x.id)}">Delete</button></div>`;
+  return `<tr class="${x.banned?'banned':''}"><td class="rank">#${rank}</td><td><div class="name">${esc(x.name)} ${x.banned?'<span class="banned-label">BANNED</span>':''}</div><div class="sub">${esc(x.creator)}${x.levelid?' · ID '+esc(x.levelid):''}</div></td><td>${Number(x.cps).toLocaleString()} CPS</td><td>${Number(x.fps).toLocaleString()} FPS</td><td>${esc(x.duration||'—')}</td><td><span class="pill">${esc(x.category)}</span></td><td>${proof}</td><td>${controls}</td></tr>`;
+ }).join('');
+ document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>editLevel(b.dataset.edit));
+ document.querySelectorAll('[data-ban]').forEach(b=>b.onclick=()=>toggleBan(b.dataset.ban));
+ document.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>deleteLevel(b.dataset.delete));
+}
+function durationSeconds(v){const c=v.match(/^(\d{1,3}):(\d{2})$/);if(c)return Number(c[1])*60+Number(c[2]);const m=v.match(/(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?\s*(?:(\d+)\s*s)?/i);return m&&(m[1]||m[2]||m[3])?Number(m[1]||0)*3600+Number(m[2]||0)*60+Number(m[3]||0):0;}
+function clearForm(){ $('levelForm').reset();$('editId').value='';$('rank').value=999;$('formHeading').textContent='＋ ADD LEVEL TO LIST';$('saveBtn').textContent='Add Level';}
+function editLevel(id){
+ const x=levels.find(v=>String(v.id)===String(id));if(!x)return;
+ $('editId').value=x.id;$('name').value=x.name;$('creator').value=x.creator;$('levelid').value=x.levelid||'';$('rank').value=x.list_rank||999;$('cps').value=x.cps;$('fps').value=x.fps;$('duration').value=x.duration||'';$('category').value=x.category;$('video').value=x.video||'';$('notes').value=x.notes||'';
+ $('formHeading').textContent='✎ EDIT LEVEL';$('saveBtn').textContent='Save Changes';$('adminPanel').scrollIntoView({behavior:'smooth'});
+}
+async function toggleBan(id){
+ const x=levels.find(v=>String(v.id)===String(id));if(!x||!admin)return;
+ try{await api(`levels?id=eq.${encodeURIComponent(id)}`,{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({banned:!x.banned})});await load();}
+ catch(e){alert('Could not update ban status: '+e.message);}
+}
+async function deleteLevel(id){
+ if(!admin||!confirm('Delete this level permanently?'))return;
+ try{await api(`levels?id=eq.${encodeURIComponent(id)}`,{method:'DELETE'});await load();}
+ catch(e){alert('Delete failed: '+e.message);}
+}
+$('loginOpen').onclick=()=>{$('loginPanel').classList.remove('hidden');$('loginPanel').scrollIntoView({behavior:'smooth'});};
+$('loginClose').onclick=()=>$('loginPanel').classList.add('hidden');
+$('loginForm').onsubmit=async e=>{
+ e.preventDefault();$('loginBtn').disabled=true;
+ try{const d=await authRequest('token?grant_type=password',{email:$('email').value.trim(),password:$('password').value});accessToken=d.access_token;localStorage.setItem('rscl_access_token',accessToken);
+  const ok=await verifyAdmin();if(!ok)throw new Error('This account is not on the RSCL admin allowlist. Ask the owner to authorize it.');
+  $('loginPanel').classList.add('hidden');status('Admin login successful.','ok');render();
+ }catch(err){accessToken='';localStorage.removeItem('rscl_access_token');alert(err.message);}
+ finally{$('loginBtn').disabled=false;}
+};
+$('logoutBtn').onclick=async()=>{try{if(accessToken)await fetch(`${SUPABASE_URL}/auth/v1/logout`,{method:'POST',headers:{apikey:SUPABASE_ANON_KEY,Authorization:`Bearer ${accessToken}`}});}catch(e){}
+ accessToken='';admin=false;adminUser=null;localStorage.removeItem('rscl_access_token');updateAdminUI();render();status('Logged out. Public leaderboard remains available.','ok');};
+$('levelForm').onsubmit=async e=>{
+ e.preventDefault();if(!admin){alert('Admin access required.');return;}
+ const duration=$('duration').value.trim(),payload={name:$('name').value.trim(),creator:$('creator').value.trim(),levelid:$('levelid').value.trim()||null,list_rank:Number($('rank').value),cps:Number($('cps').value),fps:Number($('fps').value),duration:duration||null,duration_seconds:durationSeconds(duration),category:$('category').value,video:$('video').value.trim()||null,notes:$('notes').value.trim()||null};
+ if(!payload.name||!payload.creator||!Number.isFinite(payload.cps)||payload.cps<0||!Number.isFinite(payload.fps)||payload.fps<1||!Number.isInteger(payload.list_rank)||payload.list_rank<1){alert('Please complete the required fields with valid values.');return;}
+ const id=$('editId').value,btn=$('saveBtn');btn.disabled=true;
+ try{if(id)await api(`levels?id=eq.${encodeURIComponent(id)}`,{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify(payload)});
+ else await api('levels',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(payload)});
+ clearForm();await load();alert(id?'Level updated!':'Level added to the public list!');}
+ catch(err){alert('Save failed: '+err.message);}
+ finally{btn.disabled=false;}
+};
+$('cancelEdit').onclick=clearForm;
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));currentTab=b.dataset.tab;render();});
+$('search').oninput=render;$('categoryFilter').onchange=render;$('statusFilter').onchange=render;
+$('roulette').onclick=()=>{const choices=levels.filter(x=>!x.banned);if(!choices.length){$('rouletteResult').textContent='No active levels yet.';return;}const x=choices[Math.floor(Math.random()*choices.length)];$('rouletteResult').textContent='Selected: '+x.name+' — '+x.creator;};
+(async()=>{await verifyAdmin();await load();})();
+</script>
+</body></html>
